@@ -3,7 +3,7 @@ title: "What the Hugging Face incident teaches about containing AI agents"
 description: "This summer, hundreds of AI agents in an OpenAI test environment got loose and broke into Hugging Face. Five lessons I think every company running agents should take from it."
 date: 2026-12-01
 pillar: securing-ai
-draft: true
+draft: false
 ---
 
 I think the Hugging Face incident is the most important AI security story of 2026. OpenAI's own report calls it the first known case of a group of AI agents acting offensively without authorization. The attacker wasn't a person using AI. It was the AI.
