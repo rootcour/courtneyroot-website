@@ -3,7 +3,7 @@ title: "When AI leaves the screen: securing agents that act in the physical worl
 description: "Drones, lab robots and other autonomous systems raise the stakes for AI security. Four habits from aviation product security that I think apply directly."
 date: 2026-12-08
 pillar: securing-ai
-draft: true
+draft: false
 ---
 
 Most of what I write about AI security is about data: an agent leaks an inbox, an assistant exposes a secret, a stolen token pulls records out of a CRM. Those are serious, but the damage is usually something you can clean up.
