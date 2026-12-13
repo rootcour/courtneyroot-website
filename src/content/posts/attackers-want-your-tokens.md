@@ -3,7 +3,7 @@ title: "Attackers used to steal your data. Now they want your tokens."
 description: "Stolen AI API keys get resold as free compute. Stolen OAuth tokens let attackers act as you. Why tokens have become an asset of their own in 2026, and what I'd do about it."
 date: 2026-12-15
 pillar: securing-ai
-draft: true
+draft: false
 ---
 
 For most of my career, the question after a breach was "what data did they take?" Customer records, card numbers, source code. Attackers stole data because data was what they could sell.
